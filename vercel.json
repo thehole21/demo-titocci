@@ -1,0 +1,16 @@
+{
+  "rewrites": [
+    {
+      "source": "/ME-042",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/ST-118",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/PV-076",
+      "destination": "/index.html"
+    }
+  ]
+}
